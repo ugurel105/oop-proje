@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+    // Yazar:Mehmet Selim Yazıcı          Tarih: 18.12.2026
 // Projedeki tum ozel exception siniflari. Hepsi SystemException'dan turer,
 // boylece main() icinde tek bir catch (const SystemException&) yeterlidir.
 // Siniflar kucuk oldugu icin ayri .cpp gerektirmez (inline).

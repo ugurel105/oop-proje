@@ -1,4 +1,4 @@
-// Yazar: Uye 2 (adinizi yazin)            Tarih: 18.12.2026
+// Mehmet Selim Yazıcı          Tarih: 27.12.2026
 // Donem icinde acilan bir ders.
 //
 // SAHIPLIK KURALLARI (ortak karar):
