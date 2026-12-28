@@ -1,4 +1,4 @@
-// Yazar: Uye 3 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar:Emirhan Peker            Tarih: 27.12.2026
 // Kullanicilari ve dersleri tutar, aralarindaki islemleri yurutur.
 //
 // SAHIPLIK: users ve courses'a Department sahiptir (composition),

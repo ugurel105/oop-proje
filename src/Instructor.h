@@ -1,4 +1,4 @@
-// Yazar: Uye 3 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar:Emirhan Peker           Tarih: 27.12.2026
 // Ders veren kullanici. Yalnizca kendi dersleri uzerinde islem yapabilir.
 #ifndef INSTRUCTOR_H
 #define INSTRUCTOR_H

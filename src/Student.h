@@ -1,4 +1,4 @@
-// Yazar: Uye 3 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar:Emirhan Peker            Tarih: 27.12.2026
 // Derslere kaydolan kullanici.
 #ifndef STUDENT_H
 #define STUDENT_H
