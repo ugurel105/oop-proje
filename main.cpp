@@ -1,4 +1,4 @@
-// Yazar: Grup Ortak                Tarih: 29.12.2026
+// Yazar: Uğur El              Tarih: 29.12.2026
 // Ders Kayit ve Not Sistemi - Ana program (main).
 //
 // ================== ORNEK GIRIS BILGILERI ==================
