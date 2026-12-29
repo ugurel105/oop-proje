@@ -2,7 +2,7 @@
 // Ogretim elemani sinifi: yalnizca kendi dersleri uzerinde islem yapan menu.
 
 #include "Instructor.h"
-
+#include "Student.h"
 #include <iomanip>
 #include <iostream>
 #include <limits>
