@@ -1,4 +1,4 @@
-    // Yazar: Uye 2 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Mehmet Selim Yazici        Tarih: 18.12.2026
 // Bir ogrencinin bir derse kaydi. Course'un icinde vector<Enrollment> olarak tutulur.
 #ifndef ENROLLMENT_H
 #define ENROLLMENT_H
