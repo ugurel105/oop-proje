@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Uye 1 Uğur el          Tarih: 18.12.2026
 // 100 uzerinden notlandirilan, istege bagli ek puani olan proje.
 #ifndef PROJECT_H
 #define PROJECT_H

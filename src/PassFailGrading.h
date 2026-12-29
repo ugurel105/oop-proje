@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Uye 1 Uğur el           Tarih: 18.12.2026
 // Ortalama >= 60 ve passed true ise "YT", degilse "YZ".
 #ifndef PASSFAILGRADING_H
 #define PASSFAILGRADING_H

@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Uye 1 Uğur el           Tarih: 18.12.2026
 // Notlandirilan bilesenler icin abstract base class (Exam, Homework, Project).
 #ifndef ASSESSMENT_H
 #define ASSESSMENT_H
