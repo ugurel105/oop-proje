@@ -85,7 +85,7 @@ void Course::enroll(Student* s) {
 
 	if (findEnrollment(s->getID()) != nullptr) { throw DuplicateEnrollmentException("Zaten kayitli"); }
 
-	if (enrollments.size() >= capacity) { throw CapacityExceededException("Max ogrenci kapasitesi asildi"); }
+	if (enrollments.size() >= static_cast<size_t>(capacity)) { throw CapacityExceededException("Max ogrenci kapasitesi asildi"); }
 
 
 	enrollments.push_back(Enrollment(s));//    explicit Enrollment(Student* student) seklinde tanımlandıgı icin kendisiyle çağrılır
