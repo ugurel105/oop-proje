@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Uye 1 Uğur el           Tarih: 18.12.2026
 // maxScore uzerinden notlandirilan odev.
 #ifndef HOMEWORK_H
 #define HOMEWORK_H

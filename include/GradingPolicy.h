@@ -1,4 +1,4 @@
-// Yazar: Uye 1 (adinizi yazin)            Tarih: 18.12.2026
+// Yazar: Uye 1 Uğur el            Tarih: 18.12.2026
 // Ortalamayi harf notuna ceviren kural (Strategy deseni).
 #ifndef GRADINGPOLICY_H
 #define GRADINGPOLICY_H

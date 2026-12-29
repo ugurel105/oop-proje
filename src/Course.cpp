@@ -79,13 +79,17 @@ Enrollment* Course::findEnrollment(int studentID) {
 
 void Course::enroll(Student* s) {
 
+	if (s == nullptr) {
+		throw NotFoundException("Ogrenci bulunamadi");
+	}
+
 	if (status != CourseStatus::Open) {
 		throw InvalidStateException("Ders acik degil!");
 	}
 
 	if (findEnrollment(s->getID()) != nullptr) { throw DuplicateEnrollmentException("Zaten kayitli"); }
 
-	if (enrollments.size() >= capacity) { throw CapacityExceededException("Max ogrenci kapasitesi asildi"); }
+	if (enrollments.size() >= static_cast<size_t>(capacity)) { throw CapacityExceededException("Max ogrenci kapasitesi asildi"); }
 
 
 	enrollments.push_back(Enrollment(s));//    explicit Enrollment(Student* student) seklinde tanımlandıgı icin kendisiyle çağrılır
@@ -183,14 +187,17 @@ void Course::finalizeGrades() {
 void Course::printGradeList() const {
 	cout << courseID << " " << name << endl;
 
-	for (const Enrollment& x : enrollments) { //ID  ve isim yazzdırır her ogrencinin
+	ios::fmtflags oldFlags = cout.flags();
+	streamsize oldPrecision = cout.precision();
+	cout << fixed << setprecision(2);
+
+	for (const Enrollment& x : enrollments) { //ID ve isim yazdirir her ogrencinin
 		cout << x.getStudent()->getID() << " "
 			<< x.getStudent()->getName() << " ";
 
-
-		cout << fixed << setprecision(2);
-
-		for (double puan : x.getScores()) {
+		const vector<double>& scores = x.getScores();
+		for (size_t i = 0; i < assessments.size(); ++i) {
+			double puan = (i < scores.size()) ? scores[i] : 0.0;
 			cout << puan << " ";
 		}
 
@@ -199,8 +206,8 @@ void Course::printGradeList() const {
 		cout << endl;
 	}
 
-
-
+	cout.flags(oldFlags);
+	cout.precision(oldPrecision);
 }
 
 
